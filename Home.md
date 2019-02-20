@@ -4,9 +4,14 @@ The name of the application will be "PokeClicker". In this application, we will 
 
 This application will be based on [PokeAPI](https://pokeapi.co). This is a very extensive API that currently contains 964 different types of pokemon and 954 different items. From this API we can get all images of pokemon and items. Apart from this, we can get different information about these like the value of an item or the experience points of a pokemon. The amount of data of this API we will use depends on the progress we'll make during the project.
 
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+Glossary:
+| Keyword              |                                                                                                                                                  Meaning                                                                                                                                                 |
+|----------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Pokeball             | The pokeball is the entity the user clicks to collect pokedollars. The amount of pokedollars collected depends on the amount of click-increasing items (modifiers) the user has.                                                                                                                         |
+| Pokedollar           | Pokedollar is the currency which the user collects. With Pokedollars, the user can buy Booster Packs.                                                                                                                                                                                                    |
+| Booster pack         | A booster pack can be bought with pokedollars. A booster pack contains a random set of Pokemon and Items.                                                                                                                                                                                                |
+| Pokemon              | A pokemon is one of the collectables in this game. Pokemon are randomly distributed over the booster packs. Pokemon collect pokedollars autonomously.                                                                                                                                                    |
+| Item                 | Items are the other collectible in this game. Items are randomly distributed over the booster packs. Pokemon enhance either a players' click rate.                                                                                                                                                       |
+| Click rate modifiers | Click rate modifiers change the amount of pokedollar collected by a single click. There are two types of modifiers: fixed and multiplier. Fixed modifiers edit the players' amount of pokedollars per click by a fixed amount. Multiplier modifiers multiply the current click rate by a certain amount. |
+| Player               | A player refers to an account of a user of PokeClicker. A player has their own pokedollars, pokemon and items.                                                                                                                                                                                           |
     
