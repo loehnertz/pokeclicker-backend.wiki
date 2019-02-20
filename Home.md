@@ -5,6 +5,7 @@ The name of the application will be "PokeClicker". In this application, we will 
 This application will be based on [PokeAPI](https://pokeapi.co). This is a very extensive API that currently contains 964 different types of pokemon and 954 different items. From this API we can get all images of pokemon and items. Apart from this, we can get different information about these like the value of an item or the experience points of a pokemon. The amount of data of this API we will use depends on the progress we'll make during the project.
 
 Glossary:
+ 
 | Keyword              |                                                                                                                                                  Meaning                                                                                                                                                 |
 |----------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Pokeball             | The pokeball is the entity the user clicks to collect pokedollars. The amount of pokedollars collected depends on the amount of click-increasing items (modifiers) the user has.                                                                                                                         |
