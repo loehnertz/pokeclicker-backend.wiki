@@ -6,4 +6,5 @@ books, blogs, case studies, DevOps products and tools documentation
 tasks and selected platforms
 
 Current sources:
+
 Jastian Ganaputra, and Bens Pardamean. "Asynchronous Publish/Subscribe Architecture Over WebSocket for Building Real-time Web Applications." _INTERNETWORKING INDONESIA_ 7.2 (2015): 15-19. [Link to PDF](https://www.researchgate.net/profile/Bens_Pardamean/publication/298217390_Asynchronous_PublishSubscribe_Architecture_over_WebSocket_for_Building_Real-time_Web_Applications/links/56e7652408ae85e780d005e6.pdf)
