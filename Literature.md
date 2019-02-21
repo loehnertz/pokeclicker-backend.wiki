@@ -10,3 +10,12 @@ tasks and selected platforms
 Current sources:
 
 Jastian Ganaputra, and Bens Pardamean. "Asynchronous Publish/Subscribe Architecture Over WebSocket for Building Real-time Web Applications." _INTERNETWORKING INDONESIA_ 7.2 (2015): 15-19. [Link to PDF](https://www.researchgate.net/profile/Bens_Pardamean/publication/298217390_Asynchronous_PublishSubscribe_Architecture_over_WebSocket_for_Building_Real-time_Web_Applications/links/56e7652408ae85e780d005e6.pdf)
+
+@inproceedings{riungu2016devops,
+  title={DevOps adoption benefits and challenges in practice: a case study},
+  author={Riungu-Kalliosaari, Leah and M{\"a}kinen, Simo and Lwakatare, Lucy Ellen and Tiihonen, Juha and M{\"a}nnist{\"o}, Tomi},
+  booktitle={International Conference on Product-Focused Software Process Improvement},
+  pages={590--597},
+  year={2016},
+  organization={Springer}
+}
