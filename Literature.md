@@ -1,7 +1,9 @@
 For the literature review assignment, we need:
+
 • Minimum 8 literature sources of which at least 2 academic research papers, 2 related to
 DevOps/Agile technologies adopted in the project, others include best industry practices,
 books, blogs, case studies, DevOps products and tools documentation
+
 • When reviewing DevOps tools, at least 3 tools to be reviewed in the context of the project
 tasks and selected platforms
 
