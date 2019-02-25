@@ -20,4 +20,13 @@ Jastian Ganaputra, and Bens Pardamean. "Asynchronous Publish/Subscribe Architect
   year={2016},
   organization={Springer}
 }
+
+@inproceedings{rahman2016software,
+  title={Software security in devops: synthesizing practitioners’ perceptions and practices},
+  author={Rahman, Akond Ashfaque Ur and Williams, Laurie},
+  booktitle={2016 IEEE/ACM International Workshop on Continuous Software Evolution and Delivery (CSED)},
+  pages={70--76},
+  year={2016},
+  organization={IEEE}
+}
 ```
