@@ -5,4 +5,4 @@ Overview of issues can be found at our [Github Issue Boards](https://github.com/
 
 ### Report of sprint one:
 We had six issues planned for the first sprint (Backend #1, #3 #4, #14, Frontend #2, #8, Pipeline #1 and #3)
-Of those six issues, only backend #3 was not fully finished, but the parts that were finished were added and a new issue was made for the still needed parts)
+All six of those issues very finished and using pull request were added to the main branch.
