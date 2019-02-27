@@ -1,7 +1,8 @@
 ### Milestone 1:
-* Consolidated web-application project.
-* Basic frontend and backend framework in place, basic functionality on web application.
-* DevOps pipeline set up containing continuous deployment and basic monitoring.
+* Consolidated web-application project idea.
+* Software Stack defined.
+* Basic frontend and backend development framework in place.
+* DevOps pipeline set up containing continuous integration, deployment and basic testing and monitoring.
 
 ### Milestone 2:
 * First version of complete web-application finished with all necessary elements, although minimal, in place. 
@@ -10,5 +11,5 @@
 * Literature review completed.
 
 ### Milestone 3:
-* Final version of web-application finished.
+* Final version of web-application.
 * Technical report finished.
