@@ -9,24 +9,8 @@ tasks and selected platforms
 
 Current sources:
 
-Jastian Ganaputra, and Bens Pardamean. "Asynchronous Publish/Subscribe Architecture Over WebSocket for Building Real-time Web Applications." _INTERNETWORKING INDONESIA_ 7.2 (2015): 15-19. [Link to PDF](https://www.researchgate.net/profile/Bens_Pardamean/publication/298217390_Asynchronous_PublishSubscribe_Architecture_over_WebSocket_for_Building_Real-time_Web_Applications/links/56e7652408ae85e780d005e6.pdf)
+- Jastian Ganaputra, and Bens Pardamean. "Asynchronous Publish/Subscribe Architecture Over WebSocket for Building Real-time Web Applications." _INTERNETWORKING INDONESIA_ 7.2 (2015): 15-19. [Link to PDF](https://www.researchgate.net/profile/Bens_Pardamean/publication/298217390_Asynchronous_PublishSubscribe_Architecture_over_WebSocket_for_Building_Real-time_Web_Applications/links/56e7652408ae85e780d005e6.pdf)
 
-```
-@inproceedings{riungu2016devops,
-  title={DevOps adoption benefits and challenges in practice: a case study},
-  author={Riungu-Kalliosaari, Leah and M{\"a}kinen, Simo and Lwakatare, Lucy Ellen and Tiihonen, Juha and M{\"a}nnist{\"o}, Tomi},
-  booktitle={International Conference on Product-Focused Software Process Improvement},
-  pages={590--597},
-  year={2016},
-  organization={Springer}
-}
+- Riungu-Kalliosaari, Leah, et al. "DevOps adoption benefits and challenges in practice: a case study." International Conference on Product-Focused Software Process Improvement. Springer, Cham, 2016.
 
-@inproceedings{rahman2016software,
-  title={Software security in devops: synthesizing practitioners’ perceptions and practices},
-  author={Rahman, Akond Ashfaque Ur and Williams, Laurie},
-  booktitle={2016 IEEE/ACM International Workshop on Continuous Software Evolution and Delivery (CSED)},
-  pages={70--76},
-  year={2016},
-  organization={IEEE}
-}
-```
+- Rahman, Akond Ashfaque Ur, and Laurie Williams. "Software security in devops: synthesizing practitioners’ perceptions and practices." 2016 IEEE/ACM International Workshop on Continuous Software Evolution and Delivery (CSED). IEEE, 2016.
