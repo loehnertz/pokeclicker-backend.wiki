@@ -4,7 +4,7 @@ The name of the application will be "PokeClicker". In this application, we will 
 
 This application will be based on [PokeAPI](https://pokeapi.co). This is a very extensive API that currently contains 964 different types of pokemon and 954 different items. From this API we can get all images of pokemon and items. Apart from this, we can get different information about these like the value of an item or the experience points of a pokemon. The amount of data of this API we will use depends on the progress we'll make during the project.
 
-We will use Kotlin for the backend of the project, and React-Redux for the frontend. Our current plan for the pipeline architecture is using Github, Jenkins and Docker to provide continuous testing, integration, and deployment.
+We will use Kotlin for the backend of the project, and React-Redux for the frontend. Our current plan for the pipeline architecture is using Github, Jenkins, Docker, Ansible and Selenium to provide continuous testing, integration, and deployment.
 
 Glossary:
  
