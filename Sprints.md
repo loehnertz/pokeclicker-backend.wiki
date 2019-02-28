@@ -6,5 +6,6 @@ In our first sprint meeting, we decided on the architecture and pipeline we were
 ### Report of sprint one:
 In our first sprint, we had 11 issues planned and finished 10 of them. We are happy with how it went, and accept the fact that we have to take that one issue into our next sprint. Although the sprint planning resulted in many great tickets, some turned out to be not specific enough. For example: #8: Create the REST-API for the frontend was way to big and should have been split into multiple tickets from the start. We now had to do that during the sprint to keep the work overseeable and easier to separate. We learned from this to better inspect the tickets we made and really think about problems that could be caused by it.  
 
-## Sprint 2 (Feb 28 - March 14)
+## Sprint 2 (Feb 28 - March 14) [Github Issue Boards](https://github.com/orgs/pokeclicker/projects/5)
 In the planning for sprint 2 we decided on the issues we though were necessary to have a full working application running, however minimal. 
+
