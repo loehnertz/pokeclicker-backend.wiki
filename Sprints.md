@@ -10,7 +10,7 @@ In our first sprint, we had 11 issues planned and finished 10 of them. We are ha
 In the planning for sprint 2 we decided on the issues we though were necessary to have a full working application running, however minimal. 
 
 ### Report of sprint two:
-In this sprint we finished 22/23 issues, and we postponed that one issue since we determined that to not be part of the MVP. 
+In this sprint we finished 19/20 issues, and we postponed that one issue since we determined that to not be part of the MVP. 
 
 #### Backend:
 For the backend we significantly improved the error logging to pinpoint where issues arised in our application and to be able to detect exceptions. We added websockets to asynchonrously communicate between the server and the frontend, for features such as retrieving the current balance and manually increases the balance when the Pokebal is clicked. We added a semaphore to prevent a user from opening multiple tabs to trick the server into incrementing their incomes. We finished the controllers for all the needed endpoints. We also made sure that the balance calculation of the user is done completely server side to prevent malicious intents of users trying to finagle funds. We increased the security of the system by making sure users are only detected by their tokens, so to authorize yourself you had to add a token to each request. This way, we achieved two advantages. Firstly, we made it possible to have a session-less application. Secondly, the only open attack vector is obtaining a token from another users.
